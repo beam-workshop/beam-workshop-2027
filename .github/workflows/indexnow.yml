@@ -1,0 +1,26 @@
+name: Submit to IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Wait for GitHub Pages key file and submit to IndexNow
+        run: |
+          KEY_URL="https://beam-workshop.github.io/beam-workshop-2027/4f8b92c1e6d34a70b5819c2e7d04f6a3.txt"
+          for i in $(seq 1 18); do
+            CODE=$(curl -s -o /dev/null -w "%{http_code}" "${KEY_URL}")
+            if [ "${CODE}" = "200" ]; then
+              break
+            fi
+            echo "Attempt ${i}/18: key file HTTP ${CODE}, waiting 10s for GitHub Pages..."
+            sleep 10
+          done
+          bash scripts/submit-indexnow.sh
