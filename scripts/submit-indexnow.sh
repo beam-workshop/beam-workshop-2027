@@ -2,7 +2,7 @@
 set -euo pipefail
 
 HOST="beam-workshop.github.io"
-BASE_URL="https://beam-workshop.github.io/beam-workshop-2027"
+BASE_URL="https://beam-workshop.github.io"
 KEY="4f8b92c1e6d34a70b5819c2e7d04f6a3"
 KEY_URL="${BASE_URL}/${KEY}.txt"
 

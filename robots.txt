@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /mind-body-soul-standalone.html
-Disallow: /beam-workshop-2027/mind-body-soul-standalone.html
 
-Sitemap: https://beam-workshop.github.io/beam-workshop-2027/sitemap.xml
+Sitemap: https://beam-workshop.github.io/sitemap.xml
