@@ -2,7 +2,7 @@
 
 > Official website for the ICLR 2027 Workshop "Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence" in San Francisco, CA (April 29–30, 2027).
 
-- Canonical URL: https://beam-workshop.github.io/beam-workshop-2027/
+- Canonical URL: https://beam-workshop.github.io/
 - Host Conference: Fifteenth International Conference on Learning Representations (ICLR 2027), April 26–30, 2027
 - Workshop Dates: April 29–30, 2027 (single-day in-person workshop)
 - Venue: Moscone Center, 747 Howard St, San Francisco, CA 94103, USA
