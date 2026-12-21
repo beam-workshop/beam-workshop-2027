@@ -1,0 +1,45 @@
+# Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence (ICLR 2027 Workshop)
+
+> Official website for the ICLR 2027 Workshop "Mind, Body and Soul: Biomedical Brain Science Meets AI and Embodied Intelligence" in San Francisco, CA (April 29–30, 2027).
+
+- Canonical URL: https://beam-workshop.github.io/beam-workshop-2027/
+- Host Conference: Fifteenth International Conference on Learning Representations (ICLR 2027), April 26–30, 2027
+- Workshop Dates: April 29–30, 2027 (single-day in-person workshop)
+- Venue: Moscone Center, 747 Howard St, San Francisco, CA 94103, USA
+- Contact: mbs.ai.brain.workshop@gmail.com
+
+## Overview
+
+Recent advances in biomedical AI, foundation models, neuroimaging, neural data analysis, and embodied agents are reshaping how we study the brain and build intelligent systems. This workshop creates a shared forum connecting three themes:
+
+1. **Biomedical brain science**: Neuroimaging, neural signals, brain disorders, clinical prediction, intervention modeling, biomarkers, and data-driven neuroscience.
+2. **AI for the brain**: Foundation models for neuroscience and biomedicine, multimodal brain data, interpretable AI, simulation, digital twins, and scientific discovery.
+3. **Embodied intelligence**: Brain-inspired agents, perception-action loops, active learning, world models, robotics, cognitive maps, social interaction, and adaptive behavior.
+
+## Important Dates (11:59 PM AoE)
+
+- Submission opens: January 4, 2027 (tentative)
+- Submission deadline: February 1, 2027
+- Acceptance notification: February 26, 2027
+- Camera-ready deadline: March 26, 2027 (tentative)
+- Workshop date: April 29–30, 2027
+
+## Confirmed Invited Speakers
+
+- Juan (Helen) Zhou — National University of Singapore (https://discovery.nus.edu.sg/3278-juan-helen-zhou/about)
+- Carl Yang — Emory University (https://www.cs.emory.edu/~jyang71/)
+- Klaus-Robert Müller — BIFOLD · TU Berlin (https://web.ml.tu-berlin.de/author/prof.-dr.-klaus-robert-muller/)
+- Maja Matarić — University of Southern California (https://maja-mataric.web.app/)
+- Laura Gwilliams — Stanford University (https://gwilliamslab.stanford.edu/people/laura-gwilliams)
+- Alexandre Gramfort — Meta Reality Labs (https://alexandre.gramfort.net/)
+
+## Organizing Committee
+
+- Mingyuan Bai — A*STAR IAIC CFAR & RIKEN AIP (https://scholar.google.com/citations?user=lo0_2rMAAAAJ&hl=en)
+- Yi Ding — Nanyang Technological University (https://yi-ding-cs.github.io)
+- Shanglin Li — TU Berlin · BIFOLD · ATR (https://fightlesliefigt.github.io)
+- Bruno Aristimunha — Yneuro · UC San Diego INC (https://bruaristimunha.github.io)
+- Yu Zhang — Stanford University (https://profiles.stanford.edu/176276)
+- Xinliang Zhou — CogT Lab · Stanford University (https://cogtlab.stanford.edu/people/xinliang-zhou)
+- Terence Sanger — CHOC · UC Irvine (https://choc.org/medical-staff/neurology/terence-sanger-md/)
+- Eva L. Dyer — University of Pennsylvania (https://scholar.google.com/citations?user=Sb_jcHcAAAAJ&hl=en)
