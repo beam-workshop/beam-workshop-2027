@@ -19,10 +19,10 @@ Recent advances in biomedical AI, foundation models, neuroimaging, neural data a
 ## Important Dates (11:59 PM AoE)
 
 - Submission opens: January 4, 2027 (tentative)
-- Submission deadline: February 1, 2027
+- Submission deadline: February 5, 2027
 - Acceptance notification: February 26, 2027
 - Camera-ready deadline: March 26, 2027 (tentative)
-- Workshop date: April 29–30, 2027
+- Workshop day: April 29 or 30, 2027 (assigned by ICLR)
 
 ## Confirmed Invited Speakers
 
@@ -38,7 +38,7 @@ Recent advances in biomedical AI, foundation models, neuroimaging, neural data a
 - Mingyuan Bai — A*STAR IAIC CFAR & RIKEN AIP (https://scholar.google.com/citations?user=lo0_2rMAAAAJ&hl=en)
 - Yi Ding — Nanyang Technological University (https://yi-ding-cs.github.io)
 - Shanglin Li — TU Berlin · BIFOLD · ATR (https://fightlesliefigt.github.io)
-- Bruno Aristimunha — Yneuro · UC San Diego INC (https://bruaristimunha.github.io)
+- Bruno Aristimunha — UC San Diego INC (https://bruaristimunha.github.io)
 - Yu Zhang — Stanford University (https://profiles.stanford.edu/176276)
 - Xinliang Zhou — CogT Lab · Stanford University (https://cogtlab.stanford.edu/people/xinliang-zhou)
 - Terence Sanger — CHOC · UC Irvine (https://choc.org/medical-staff/neurology/terence-sanger-md/)
